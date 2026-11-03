@@ -31,5 +31,5 @@ jobs:
           host: ${{ secrets.SERVER_IP }}
           username: root
           key: ${{ secrets.SERVER_SSH_KEY }}
-          source: "adblocker.bin,android-filters.txt"
+          source: "adblocker.bin,adblocker.bin.sha256,android-filters.txt"
           target: "/var/www/html/updates/"
