@@ -6,6 +6,9 @@ const crypto = require('crypto');
 const FILTER_URLS = [
     'https://easylist.to/easylist/easyprivacy.txt',
     'https://easylist-downloads.adblockplus.org/ruadlist+easylist.txt',
+    'https://ublockorigin.github.io/uAssets/filters/annoyances.txt',
+    'https://filters.adtidy.org/extension/filters/14.txt',
+    'https://easylist.to/easylist/fanboy-annoyance.txt'
 ];
 
 async function build() {
